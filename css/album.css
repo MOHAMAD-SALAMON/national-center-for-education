@@ -1,0 +1,32 @@
+h1{
+    color: white;
+    font-size: 22px;
+    font-weight: 400;
+}
+ .linear-grad-bg{
+    background-image: linear-gradient(270deg ,#203D7C , #0B7567);
+    height: 80px;
+    display: flex;
+    align-items: center;
+}
+#album img{
+    width: 100%;
+}
+#album a{
+    color: black;
+    font-size: 20px;
+    text-decoration: none !important;
+}
+#album a p{
+    padding-top: 10px;
+}
+#albumname img{
+    width: 100%;
+    margin-top: 10px;
+}
+.col-lg-4 .row{
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
